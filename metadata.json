@@ -1,0 +1,8 @@
+{
+  "name": "Global Mitra Gateway",
+  "description": "Admin portal untuk perusahaan dengan modul Sales, Keuangan, dan HR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
